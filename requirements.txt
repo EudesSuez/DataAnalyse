@@ -1,0 +1,9 @@
+# Python 3.11 ou 3.12 recomendado (pandas/numpy ainda não suportam 3.14)
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+sqlalchemy>=2.0.23
+pandas>=2.1.0
+openpyxl>=3.1.2
+rapidfuzz>=3.5.2
+python-multipart>=0.0.6
+pydantic>=2.5.0
